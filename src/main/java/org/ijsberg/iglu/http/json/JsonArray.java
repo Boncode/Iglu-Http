@@ -58,7 +58,7 @@ public class JsonArray implements JsonStructure {
 		return this;
 	}
 
-	public JsonArray addListOfValues(List<Object> objects) {
+	public JsonArray addListOfValues(List<? extends Object> objects) {
 		for(Object object : objects) {
 			contents.add(object);
 		}

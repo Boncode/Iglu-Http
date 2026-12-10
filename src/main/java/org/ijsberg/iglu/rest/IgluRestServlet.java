@@ -17,6 +17,7 @@ import org.ijsberg.iglu.configuration.Assembly;
 import org.ijsberg.iglu.configuration.Component;
 import org.ijsberg.iglu.configuration.ConfigurationException;
 import org.ijsberg.iglu.http.json.JsonData;
+import org.ijsberg.iglu.http.json.JsonStructure;
 import org.ijsberg.iglu.logging.Level;
 import org.ijsberg.iglu.logging.LogEntry;
 import org.ijsberg.iglu.rest.model.VerboseHttpResponse;
@@ -506,7 +507,7 @@ public class IgluRestServlet extends HttpServlet {
             result = errorResult.toString();
             servletResponse.setStatus((Integer) errorResult.getAttribute("status"));
         } else if (!(result instanceof String) && restMethodData.endpoint.returnType() == JSON) {
-            if(result instanceof JsonData) {
+            if(result instanceof JsonStructure) {
                 result = result.toString();
             } else {
                 ObjectMapper mapper = new ObjectMapper();
