@@ -1,7 +1,7 @@
 if(typeof iglu == 'undefined') {
-    var iglu = new Object();
+    var iglu = {};
 }
-iglu.util = new Object();
+iglu.util = {};
 
 
 iglu.util.getGlobalObject = function(functionName) {
