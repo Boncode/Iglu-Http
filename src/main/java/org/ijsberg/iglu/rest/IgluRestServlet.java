@@ -498,8 +498,6 @@ public class IgluRestServlet extends HttpServlet {
         } catch(Exception e) {
             handleException(restMethodData, servletResponse, e);
         }
-//        System.out.println(new LogEntry(TRACE, this.getClass().getSimpleName() + " processing " + servletRequest.getPathInfo() +
-//                " finished in " + (System.currentTimeMillis() - start) + " ms"));
     }
 
     private static Object createResult(HttpServletResponse servletResponse, JsonData errorResult, Object result, RestMethodData restMethodData) throws JsonProcessingException {
